@@ -29,7 +29,7 @@ const FIELD_INFO = {
 	"08a":			["",		true,	"Mortgage Interest"],
 	"08b":			["",		true,	"Mortgage Interest Not from 1098"],
 	"08c":			["",		true,	"Mortgage Points Not from 1098"],
-	"08d":			["",		true,	"Mortgage Interest Premuiums"],
+	"08d":			["",		true,	"Mortgage Insurance Premuiums"],
 	"08e":			["",		true,	"Mortgage Deduction"],
 	"09":			["",		true,	"Investment Interest"],
 	"10":			["",		true,	"Interest Paid Deduction"],

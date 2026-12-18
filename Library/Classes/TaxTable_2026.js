@@ -11,16 +11,6 @@ export class TaxTable_2026 extends TaxTableTmpl {
 	// names in this file begin with "TY26" so the names do not conflict with corresponding
 	// symbols used for other tax years.
 	//
-	// This file contains the following tax tables. They are listed in the order they are
-	// declared in this file:
-	//
-	//	TYxx_values					Table of miscellaneous constant values
-	//	TYxx_amt_tax				AMT tax brackets
-	//	TYxx_income_tax_table		Income tax brackets
-	//	TYxx_ltc_table				LTCinsurance deduction amounts
-	//	TYxx_sales_tax_table		Sales tax deduction amounts
-	//	TYxx_ca_income_tax_table	California income tax brackets
-	//
 
 	tax_year = 2026;
 
@@ -28,12 +18,12 @@ export class TaxTable_2026 extends TaxTableTmpl {
 	// This table contains constant tax values.
 	//
 	values = {
-		// 	Name						SINGLE			HOH			MFJ			QSS			MFS
+		// Name							SINGLE			HOH			MFJ			QSS			MFS
 		"BusinessMileage":				[ 0.725,		0.725,		0.725,		0.725,		0.725		],
 		"CharityMileage":				[ 0.14,			0.14,		0.14,		0.14,		0.14		],
 		"MedicalMileage":				[ 0.205,		0.205,		0.205,		0.205,		0.21		],
 
-		//								SINGLE			HOH			MFJ			QSS			MFS
+		// Name							SINGLE			HOH			MFJ			QSS			MFS
 		"MaxCapitalLoss":				[ 3000,			3000,		3000,		3000,		1500		],
 		"MaxEducatorExpenses":			[ 350,			350,		350,		350,		350			],	// Per taxpayer
 		"MaxTaxedSS":					[ 176100,		176100,		176100,		176100,		176100		],	// TY25
@@ -123,11 +113,12 @@ export class TaxTable_2026 extends TaxTableTmpl {
 		"MaxCashDonation":				[ 1000,			1000,		2000,		1000,		1000		],
 
 		// California constants			SINGLE			HOH			MFJ			QSS			MFS
-		"CA_PersonalExemption":			[ 153,			153,		153,		153,		153			],	// TY25
-		"CA_DependentExemption":		[ 475,			475,		475,		475,		475			],	// TY25
-		"CA_StandardDeduction":			[ 5706,			11412,		11412,		11412,		5706		],	// TY25
+		"CA_PersonalExemption":			[ 158,			158,		158,		158,		158			],
+		"CA_DependentExemption":		[ 491,			491,		491,		491,		491			],
+		"CA_StandardDeduction":			[ 5900,			11800,		11800,		11800,		5900		],
 		"CA_BaseSalesTax":				[ 7.25,			7.25,		7.25,		7.25,		7.25		],	// TY25
-		"CA_RentersCredit":				[ 60,			120,		120,		120,		60			],	// TY25
+		"CA_RentersCredit":				[ 60,			120,		120,		120,		60			],
+		"CA_RentersCreditAGILimit":		[ 55830,		111660,		111660,		111660,		55830		],
 		"CA_HiIncPhaseout":				[ 252203,		378310,		504411,		504411,		252203		],	// TY25
 	
 		// Currency Exchange Rate		SINGLE			HOH			MFJ			QSS			MFS
@@ -350,34 +341,34 @@ export class TaxTable_2026 extends TaxTableTmpl {
 	ca_income_tax_table = [
 		// Filing	Start of	End of		Rate
 		// Status	Bracket		Bracket		Percent
-		[ SINGLE,	0,			11079,		1.0		],		// TY25
-		[ SINGLE,	11079,		26264,		2.0		],		// TY25
-		[ SINGLE,	26264,		41452,		4.0		],		// TY25
-		[ SINGLE,	41452,		57542,		6.0		],		// TY25
-		[ SINGLE,	57542,		72724,		8.0		],		// TY25
-		[ SINGLE,	72724,		371479,		9.3		],		// TY25
-		[ SINGLE,	371479,		445771,		10.3	],		// TY25
-		[ SINGLE,	445771,		742953,		11.3	],		// TY25
-		[ SINGLE,	742953,		MAX_DOLLAR,	12.3	],		// TY25
+		[ SINGLE,	0,			11456,		1.0		],
+		[ SINGLE,	11456,		27157,		2.0		],
+		[ SINGLE,	27157,		42861,		4.0		],
+		[ SINGLE,	42861,		59498,		6.0		],
+		[ SINGLE,	59498,		75197,		8.0		],
+		[ SINGLE,	75197,		384109,		9.3		],
+		[ SINGLE,	384109,		460927,		10.3	],
+		[ SINGLE,	460927,		768213,		11.3	],
+		[ SINGLE,	768213,		MAX_DOLLAR,	12.3	],
 
-		[ HOH,		0,			22173,		.0		],		// TY25
-		[ HOH,		22173,		52530,		2.0		],		// TY25
-		[ HOH,		52530,		67716,		4.0		],		// TY25
-		[ HOH,		67716,		83805,		6.0		],		// TY25
-		[ HOH,		83805,		98990,		8.0		],		// TY25
-		[ HOH,		98990,		505208,		9.3		],		// TY25
-		[ HOH,		505208,		606251,		10.3	],		// TY25
-		[ HOH,		606251,		1010417,	11.3	],		// TY25
-		[ HOH,		1010417,	MAX_DOLLAR,	12.3	],		// TY25
+		[ HOH,		0,			22297,		1.0		],
+		[ HOH,		22297,		54316,		2.0		],
+		[ HOH,		54316,		70018,		4.0		],
+		[ HOH,		70018,		86654,		6.0		],
+		[ HOH,		86654,		102356,		8.0		],
+		[ HOH,		102356,		522385,		9.3		],
+		[ HOH,		522385,		626864,		10.3	],
+		[ HOH,		626864,		1044771,	11.3	],
+		[ HOH,		1044771,	MAX_DOLLAR,	12.3	],
 
-		[ MFJ,		0,			22158,		1.0		],		// TY25
-		[ MFJ,		22158,		52528,		2.0		],		// TY25
-		[ MFJ,		52528,		82904,		4.0		],		// TY25
-		[ MFJ,		82904,		115084,		6.0		],		// TY25
-		[ MFJ,		115084,		145448,		8.0		],		// TY25
-		[ MFJ,		145448,		742958,		9.3		],		// TY25
-		[ MFJ,		742958,		891542,		10.3	],		// TY25
-		[ MFJ,		891542,		1485906,	11.3	],		// TY25
-		[ MFJ,		1485906,	MAX_DOLLAR,	12.3	],		// TY25
+		[ MFJ,		0,			22912,		1.0		],
+		[ MFJ,		22912,		54314,		2.0		],
+		[ MFJ,		54314,		85722,		4.0		],
+		[ MFJ,		85722,		118996,		6.0		],
+		[ MFJ,		118996,		150394,		8.0		],
+		[ MFJ,		145448,		768218,		9.3		],
+		[ MFJ,		768218,		921854,		10.3	],
+		[ MFJ,		921854,		1536426,	11.3	],
+		[ MFJ,		1536426,	MAX_DOLLAR,	12.3	],
 	];
 }

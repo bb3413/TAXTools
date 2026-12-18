@@ -40,6 +40,7 @@ export class F540 extends TaxForm {
 		const tp = Taxpayer.getTaxpayer();
 		const personal_exemption =	tt.getTaxValue("CA_PersonalExemption");
 		const dependent_exemption =	tt.getTaxValue("CA_DependentExemption");
+		let ca_agi = 0;						// California AGI, line 17
 
 		// Filing Status
 		this.lines["001"].value	= false;	// SINGLE
@@ -97,6 +98,7 @@ export class F540 extends TaxForm {
 		this.lines["015"].value	= this.subtract("013", "014");			// AGI - Subtractions
 		this.lines["016"].value	= TaxFormObj.getValue("F540CA", "C-27C");	// Additions
 		this.lines["017"].value	= this.add("015", "016");				// AGI + Additions
+		ca_agi = this.line("017");										// California AGI
 		this.lines["018"].value	= TaxFormObj.getValue("F540CA", "D-30");	// Deductions
 		this.lines["019"].value	= Math.max(0, this.subtract("017", "018"));	// Taxable Income
 
@@ -117,7 +119,9 @@ export class F540 extends TaxForm {
 		this.lines["044"].value	= 0;									// Other Credit
 		this.lines["045"].value	= 0;									// Other Credit
 		this.lines["046"].value	= 0;									// Renter's Credit
-		if (tp.rents_home) {
+		if (tp.rents_home && (ca_agi <= tt.getTaxValue("CA_RentersCreditAGILimit"))) {
+			// Renter's credit should alctually be prorated by the number of months
+			// the taxpayer rented in California.
 			this.lines["046"].value	= tt.getTaxValue("CA_RentersCredit");
 		}
 		// Total Special Credits

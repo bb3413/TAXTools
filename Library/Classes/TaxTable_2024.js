@@ -11,16 +11,6 @@ export class TaxTable_2024 extends TaxTableTmpl {
 	// names in this file begin with "TY24" so the names do not conflict with corresponding
 	// symbols used for other tax years.
 	//
-	// This file contains the following tax tables. They are listed in the order they are
-	// declared in this file:
-	//
-	//	TYxx_values					Table of miscellaneous constant values
-	//	TYxx_amt_tax				AMT tax brackets
-	//	TYxx_income_tax_table		Income tax brackets
-	//	TYxx_ltc_table				LTCinsurance deduction amounts
-	//	TYxx_sales_tax_table		Sales tax deduction amounts
-	//	TYxx_ca_income_tax_table	California income tax brackets
-	//
 
 	tax_year = 2024;
 
@@ -28,12 +18,12 @@ export class TaxTable_2024 extends TaxTableTmpl {
 	// This table contains constant tax values.
 	//
 	values = {
-		// 	Name						SINGLE			HOH			MFJ			QSS			MFS
+		// Name							SINGLE			HOH			MFJ			QSS			MFS
 		"BusinessMileage":				[ 0.67,			0.67,		0.67,		0.67,		0.67		],
 		"CharityMileage":				[ 0.14,			0.14,		0.14,		0.14,		0.14		],
 		"MedicalMileage":				[ 0.21,			0.21,		0.21,		0.21,		0.21		],
 
-		//								SINGLE			HOH			MFJ			QSS			MFS
+		// Name							SINGLE			HOH			MFJ			QSS			MFS
 		"MaxCapitalLoss":				[ 3000,			3000,		3000,		3000,		1500		],
 		"MaxEducatorExpenses":			[ 300,			300,		300,		300,		300			],	// Per taxpayer
 		"MaxTaxedSS":					[ 176100,		176100,		176100,		176100,		176100		],
@@ -128,6 +118,7 @@ export class TaxTable_2024 extends TaxTableTmpl {
 		"CA_StandardDeduction":			[ 5540,			11080,		11080,		11080,		5540		],
 		"CA_BaseSalesTax":				[ 7.25,			7.25,		7.25,		7.25,		7.25		],
 		"CA_RentersCredit":				[ 60,			120,		120,		120,		60			],
+		"CA_RentersCreditAGILimit":		[ MAX_DOLLAR,	MAX_DOLLAR,	MAX_DOLLAR,	MAX_DOLLAR,	MAX_DOLLAR	],
 		"CA_HiIncPhaseout":				[ 244857,		367291,		489719,		489719,		244857		],
 	
 		// Currency Exchange Rate		SINGLE			HOH			MFJ			QSS			MFS

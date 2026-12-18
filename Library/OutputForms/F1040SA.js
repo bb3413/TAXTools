@@ -58,7 +58,7 @@ export class F1040SA extends TaxForm {
 		this.lines["08a"].value	= TaxFormObj.getValue("F1098", "01"); // Mortgage Interest
 		this.lines["08b"].value	= 0;								// Mortgage Interest
 		this.lines["08c"].value	= 0;								// Mortgage Points
-		this.lines["08d"].value	= 0;								// Reserved
+		this.lines["08d"].value	= TaxFormObj.getValue("F1098", "05");// PMI
 		this.lines["08e"].value	= this.add("08a","08b","08c");		// Mortgage Deduction
 		this.lines["09"].value	= 0;								// Investment Interest
 		this.lines["10"].value	= this.add("08e","09");				// Interest Deduction

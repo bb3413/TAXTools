@@ -11,16 +11,6 @@ export class TaxTable_2025 extends TaxTableTmpl {
 	// names in this file begin with "TY25" so the names do not conflict with corresponding
 	// symbols used for other tax years.
 	//
-	// This file contains the following tax tables. They are listed in the order they are
-	// declared in this file:
-	//
-	//	TYxx_values					Table of miscellaneous constant values
-	//	TYxx_amt_tax				AMT tax brackets
-	//	TYxx_income_tax_table		Income tax brackets
-	//	TYxx_ltc_table				LTCinsurance deduction amounts
-	//	TYxx_sales_tax_table		Sales tax deduction amounts
-	//	TYxx_ca_income_tax_table	California income tax brackets
-	//
 
 	tax_year = 2025;
 
@@ -28,12 +18,12 @@ export class TaxTable_2025 extends TaxTableTmpl {
 	// This table contains constant tax values.
 	//
 	values = {
-		// 	Name						SINGLE			HOH			MFJ			QSS			MFS
+		// Name							SINGLE			HOH			MFJ			QSS			MFS
 		"BusinessMileage":				[ 0.70,			0.70,		0.70,		0.70,		0.70		],
 		"CharityMileage":				[ 0.14,			0.14,		0.14,		0.14,		0.14		],
 		"MedicalMileage":				[ 0.21,			0.21,		0.21,		0.21,		0.21		],
 
-		//								SINGLE			HOH			MFJ			QSS			MFS
+		// Name							SINGLE			HOH			MFJ			QSS			MFS
 		"MaxCapitalLoss":				[ 3000,			3000,		3000,		3000,		1500		],
 		"MaxEducatorExpenses":			[ 300,			300,		300,		300,		300			],	// Per taxpayer
 		"MaxTaxedSS":					[ 176100,		176100,		176100,		176100,		176100		],
@@ -128,6 +118,7 @@ export class TaxTable_2025 extends TaxTableTmpl {
 		"CA_StandardDeduction":			[ 5706,			11412,		11412,		11412,		5706		],
 		"CA_BaseSalesTax":				[ 7.25,			7.25,		7.25,		7.25,		7.25		],
 		"CA_RentersCredit":				[ 60,			120,		120,		120,		60			],
+		"CA_RentersCreditAGILimit":		[ MAX_DOLLAR,	MAX_DOLLAR,	MAX_DOLLAR,	MAX_DOLLAR,	MAX_DOLLAR	],
 		"CA_HiIncPhaseout":				[ 252203,		378310,		504411,		504411,		252203		],
 	
 		// Currency Exchange Rate		SINGLE			HOH			MFJ			QSS			MFS
@@ -360,7 +351,7 @@ export class TaxTable_2025 extends TaxTableTmpl {
 		[ SINGLE,	445771,		742953,		11.3	],
 		[ SINGLE,	742953,		MAX_DOLLAR,	12.3	],
 
-		[ HOH,		0,			22173,		.0		],
+		[ HOH,		0,			22173,		1.0		],
 		[ HOH,		22173,		52530,		2.0		],
 		[ HOH,		52530,		67716,		4.0		],
 		[ HOH,		67716,		83805,		6.0		],
