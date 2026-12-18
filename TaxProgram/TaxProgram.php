@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 	<link rel="stylesheet" href="../Library/CSS/TAXTools.css" />
 	<link rel="stylesheet" href="../Library/CSS/Tooltips.css" />
 	<link rel="stylesheet" href="../Library/CSS/HTML.css" />
@@ -41,11 +42,13 @@
 			planning and analysis, not for filing your taxes.</p>
 
 			<p>Tax information is entered on a variety of worksheets and tax forms at the
-			bottom of this page. You can click on the heading of any worksheet or tax form
-			to alternately expand or collapse that form. After your tax information has been
-			entered, press the Calculate Tax Return button to create a simulated tax return.
-			Click <a href="TaxProgram-Help.html">this link</a> for more help with this
-			tool.</p>
+			bottom of this page. Since the tax forms take up so much space, you can click on
+			the heading of any worksheet or tax form, which will cause that form to
+			alternately expand or collapse.</p>
+
+			<p>After your tax information has been entered, press the Calculate Tax Return
+			button to create a simulated tax return. Click <a href="TaxProgram-Help.html">
+			this link</a> for more help with this tool.</p>
 		</div>	<!-- title-container -->
 
 		<div class="border taxpayer-container">
