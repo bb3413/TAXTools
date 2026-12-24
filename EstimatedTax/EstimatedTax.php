@@ -19,6 +19,9 @@
 
 <body>
 	<div class="taxtool-container" id="taxtool-container">
+		<p class="version-number">Version: <a href="../Version/Version.html">
+			<span id="tax-tools-version"></span></a></p>
+
 		<h1 class="title" id="title">Federal Estimated Tax Calculator</h1>
 		<h2 class="subtitle">for the Tax Year
 			<select id="tax-year" class="trigger" tooltipid="#tax-year-tt">
@@ -55,11 +58,8 @@
 				<input class="trigger input-field left" type="text" id="TaxpayersName"
 					spellcheck="false" size="36" tooltipid="#TaxpayersNameTT" />
 
-				<p class="label-field right">Version</p>
-				<p class="trigger output-field right" tooltipid="#tax-tools-version-tt">
-					<a href="../Version/Version.html">
-						<span id="tax-tools-version"></span></a>
-				</p>
+				<p></p>
+				<p></p>
 
 				<p class="label-field right">Filing Status</p>
 				<select class="trigger button" id="FilingStatus"
